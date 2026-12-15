@@ -1,0 +1,123 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FDF6EE; /* Warm Cream (Fox underbelly) */
+    color: #2B2420;            /* Deep Charcoal/Espresso (Fox paws/ears) */
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 40px;
+    line-height: 1.7;
+    
+    /* Card effect for the whole page */
+    background-image: linear-gradient(to bottom, #FFFFFF, #FFF9F2);
+    border-radius: 16px;
+    border-top: 10px solid #D9531E; /* Vibrant Fox Orange top accent */
+    box-shadow: 0 10px 30px rgba(43, 36, 32, 0.12);
+}
+
+/* 2. Main Portfolio Title */
+h1 {
+    color: #D9531E; /* Fox Fur Rust Orange */
+    text-align: center;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+/* 3. Student Name (The first h2 right under h1) */
+h1 + h2 {
+    text-align: center;
+    color: #5C4332; /* Warm Wood Brown */
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    border-bottom: 2px dashed #E89968;
+    padding-bottom: 25px;
+    margin-top: 0;
+    margin-bottom: 35px;
+    background: none;
+    padding-left: 0;
+}
+
+/* 4. Section Headings (About Me, My Exercises, etc.) */
+h2 {
+    color: #B83B0E; /* Deep Fox Russet */
+    font-size: 1.4rem;
+    margin-top: 35px;
+    margin-bottom: 12px;
+    padding: 8px 15px;
+    background-color: #FCE8DC; /* Soft Peach Tint */
+    border-left: 6px solid #D9531E;
+    border-radius: 0 8px 8px 0;
+}
+
+/* 5. Paragraph Text (Styled for your h3 tags) */
+h3 {
+    font-weight: 400; /* Makes the h3 look like clean body text instead of overly bold */
+    font-size: 1.05rem;
+    color: #3D332D;
+    background-color: #FFFFFF;
+    padding: 18px 22px;
+    margin-top: 0;
+    border-radius: 8px;
+    border: 1px solid #F2DFD3;
+    box-shadow: 0 2px 6px rgba(217, 83, 30, 0.05);
+}
+
+/* 6. Exercises List */
+ul {
+    list-style-type: none; /* Removes default bullet dots */
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Responsive 2-column grid */
+    gap: 12px;
+}
+
+li {
+    background-color: #FFFFFF;
+    border: 1px solid #F0D5C5;
+    border-left: 4px solid #E66C37;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.98rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(217, 83, 30, 0.15);
+    border-color: #D9531E;
+}
+
+/* 7. Exercise Links (Styled like Fox-Orange Badges) */
+li a {
+    display: inline-block;
+    background-color: #D9531E;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px; /* Fox-tail tip pill shape */
+    margin-right: 8px;
+    font-size: 0.88rem;
+    transition: background-color 0.2s ease;
+}
+
+li a:hover {
+    background-color: #2B2420; /* Turns dark charcoal like fox paws on hover */
+}
+
+/* 8. Mobile Responsiveness (Cellphone friendly!) */
+@media (max-width: 600px) {
+    body {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    ul {
+        grid-template-columns: 1fr; /* Stacks exercises into 1 column on phones */
+    }
+}
